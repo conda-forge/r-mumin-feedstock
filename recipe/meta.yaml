@@ -3,7 +3,7 @@
 
 package:
   name: r-mumin
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 101f332c6546bc22ab9b958345e54ca44fded2342db91c33ccbeb69c3fc9ed4a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
